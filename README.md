@@ -1,2 +1,16 @@
-# SIMPLE-CALCULATOR-
-A simple command-line calculator built with Python on OnlineGDB, supporting basic arithmetic operations.
+# Simple Calculator 🧮
+
+آلة حاسبة بسيطة مبرمجة بلغة بايثون (Python) لتنفيذ العمليات الحسابية الأساسية.
+
+## المميزات (Features)
+- الجمع (+)
+- الطرح (-)
+- الضرب (*)
+- القسمة (/)
+
+## طريقة التشغيل (How to Run)
+تأكد من تثبيت Python على جهازك، ثم شغّل الملف عبر الأمر التالي:
+
+```bash
+python calculator.py
+```
